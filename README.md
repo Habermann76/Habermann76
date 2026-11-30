@@ -23,3 +23,5 @@ Ich nutze derzeit ein kostenloses Kontingent von Devin — nach dem
 ---
 
 **Projekte:** [SysPilot](https://github.com/Habermann76/SysPilot) — PC-Autopilot in PowerShell/WPF
+
+**Links:** [Facebook](https://www.facebook.com/profile.php?id=100091377831282) · [💛 Spenden / Donate](https://ko-fi.com/Habermann76) · [Stripe](https://buy.stripe.com/00waEYchZ9wmcHl2Zv2Ji02)
