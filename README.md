@@ -22,6 +22,8 @@ Ich nutze derzeit ein kostenloses Kontingent von Devin — nach dem
 
 ---
 
-**Projekte:** [SysPilot](https://github.com/Habermann76/SysPilot) — PC-Autopilot in PowerShell/WPF
+**Projekte:** [SysPilot](https://github.com/Habermann76/SysPilot) — PC-Autopilot in PowerShell/WPF · [Cumiland](https://github.com/Habermann76/Cumiland) — Android-TV-App (220 Tube-Sites)
 
-**Links:** [Facebook](https://www.facebook.com/profile.php?id=100091377831282) · [💛 Spenden / Donate](https://ko-fi.com/Habermann76) · [Stripe](https://buy.stripe.com/00waEYchZ9wmcHl2Zv2Ji02)
+**Links:** [Facebook](https://www.facebook.com/profile.php?id=100091377831282) · [💛 Spenden / Donate (Ko-fi)](https://ko-fi.com/Habermann76) · [Stripe](https://buy.stripe.com/00waEYchZ9wmcHl2Zv2Ji02)
+
+[![Ko-fi QR Code](kofi-qr.png)](https://ko-fi.com/Habermann76)
