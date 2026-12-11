@@ -40,6 +40,12 @@ und etwas Hintergrundwissen mitbringen und auch mal recherchieren,
 damit etwas Gutes dabei entsteht kann. Bin teils noch dran am
 Arbeiten, alles im Alpha/Beta-Stadium.
 
+Besonders stolz bin ich auf [SysPilot](https://github.com/Habermann76/SysPilot), [Cumiland](https://github.com/Habermann76/Cumiland) und [Rumbland](https://github.com/Habermann76/Rumbland), die ich mit KI-Unterstützung im Rahmen des Vibecodings entwickelt habe. Einen passenden Kurs oder eine Schulung habe ich nie besucht – umso mehr freut es mich, dass schon etwas Ordentliches entstanden ist.
+
+Das Vibecoding macht mir Spaß und hilft mir, strukturiertes Denken zu üben. Gleichzeitig merke ich, dass mir noch Grundlagen fehlen und manche Aufgaben mit mehr Wissen deutlich einfacher zu lösen wären. Ein passender Kurs oder eine Schulung könnte mich weiterbringen.
+
+Auch die Kosten spielen für mich eine Rolle: Rund 10 € für Cline wären vielleicht noch machbar; 20 € für Google AI Studio würden meinem Geldbeutel schon wehtun. VS Code bietet viele leistungsfähige KI-Werkzeuge und Erweiterungen, auch wenn der Einstieg nicht immer leicht ist – ich lerne noch ständig dazu. OmniRoute finde ich praktisch, um verschiedene kostenlose Kontingente zu nutzen. Bei intensiver Nutzung wird langfristig aber wahrscheinlich ein günstiges Abo im Bereich von 10–20 € nötig sein.
+
 Ich dachte, ich mache **Donateware / Donationware**: wer mag, darf
 gerne was spenden — unaufdringlicher Hinweis dazu. Es wäre toll,
 wenn ich die KI-Nutzung oder zumindest Kaffee und evtl.
