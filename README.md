@@ -46,6 +46,12 @@ Das Vibecoding macht mir Spaß und hilft mir, strukturiertes Denken zu üben. Gl
 
 Auch die Kosten spielen für mich eine Rolle: Rund 10 € für Cline wären vielleicht noch machbar; 20 € für Google AI Studio würden meinem Geldbeutel schon wehtun. VS Code bietet viele leistungsfähige KI-Werkzeuge und Erweiterungen, auch wenn der Einstieg nicht immer leicht ist – ich lerne noch ständig dazu. OmniRoute finde ich praktisch, um verschiedene kostenlose Kontingente zu nutzen. Bei intensiver Nutzung wird langfristig aber wahrscheinlich ein günstiges Abo im Bereich von 10–20 € nötig sein.
 
+Ich richte derzeit mit KI-Unterstützung VS Code und OmniRoute so ein, dass ich möglichst viele kostenlose Kontingente nutzen kann. Das ist meine Hoffnung; wenn man ernsthaft an Projekten arbeitet und mehrere Stunden am Tag vorankommen möchte, kommt man aber vermutlich kaum um ein bezahltes KI-Abo herum. Google AI Studio und Antigravity mit den aktuellen Gemini-Modellen könnten eine interessante Option sein.
+
+Ich würde gern eine KI-Manager-Schulung besuchen und hoffe, dass das Jobcenter sie finanzieren könnte. Ich gelte als arbeitsunfähig und bin dadurch aus dem regulären Jobcenter-Angebot heraus. Nach meiner derzeitigen Situation darf ich nur noch in einer Werkstatt für Menschen mit Behinderung arbeiten. Das macht den Zugang zu passenden Weiterbildungen nicht einfach.
+
+Ein Kurs oder eine Schulung wäre für mich sehr wertvoll. Auch ein passendes Angebot an der Volkshochschule wäre willkommen; bisher habe ich dort allerdings noch keinen Kurs zu KI oder Softwareentwicklung gefunden, der zu meinem Interesse passt.
+
 Ich dachte, ich mache **Donateware / Donationware**: wer mag, darf
 gerne was spenden — unaufdringlicher Hinweis dazu. Es wäre toll,
 wenn ich die KI-Nutzung oder zumindest Kaffee und evtl.
