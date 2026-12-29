@@ -20,6 +20,16 @@ schwierig — aber ich habe eh Schlafstörungen und bin meist um
 Ich nutze derzeit ein kostenloses Kontingent von Devin — nach dem
 4.12. muss ich schauen, was ich mache.
 
+## 💡 Günstige, aber nützliche KI-Coding-Abos
+
+🇩🇪 Ok, die günstigsten, aber nützlichen Abos, die ich gefunden habe,
+sind **DeepAI Code**, **OpenCode** und **Muse Code** — auch wenn
+Letzteres bisher nur als CLI und per API-Key verfügbar ist.
+
+🇬🇧 Okay, the cheapest but useful subscriptions I found are
+**DeepAI Code**, **OpenCode** and **Muse Code** — even if the last
+one is currently only available via CLI and API key.
+
 ---
 
 **Projekte:** [SysPilot](https://github.com/Habermann76/SysPilot) — PC-Autopilot in PowerShell/WPF · [Cumiland](https://github.com/Habermann76/Cumiland) — Android-TV-App (220 Tube-Sites)
