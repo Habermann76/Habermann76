@@ -1,5 +1,7 @@
 # Habermann76
 <!-- bilingual-overview -->
+> 🇬🇧 **Full English version:** [README_EN.md](README_EN.md)
+
 
 > 🇩🇪 **Deutsch & 🇬🇧 English — kurz in zwei Sprachen, ausführlich im Text darunter.**
 >
