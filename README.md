@@ -1,4 +1,18 @@
 # Habermann76
+<!-- bilingual-overview -->
+
+> 🇩🇪 **Deutsch & 🇬🇧 English — kurz in zwei Sprachen, ausführlich im Text darunter.**
+>
+> 🇩🇪 **Wer ich bin:** Markus Habermann — Vibe Coding mit KI als Hobby, gegen Langeweile und für mehr Struktur im Kopf. Kaffee mit L-Theanin (Fokus ohne Jitter!), nachts um 0:30 Uhr oft schon wach und trotzdem am Bauen.
+>
+> 🇬🇧 **Who I am:** Markus Habermann — vibe coding with AI as a hobby against boredom and for a more structured mind. Coffee with L-theanine (focus without the jitters!), often awake at 0:30 — and building anyway.
+>
+> 🇩🇪 **Meine Projekte & ihre Vorteile:** [SysPilot](https://github.com/Habermann76/SysPilot) — free PC autopilot, no telemetry, no Electron bloat · [Cumiland](https://github.com/Habermann76/Cumiland) — Android TV app with 496 sources, built for the remote control · [Rumbland](https://github.com/Habermann76/Rumbland) — a proper Rumble client for TV, because the official app drove me up the wall.
+>
+> 🇬🇧 **My projects & their advantages:** Free & open source (donationware), built in spare time, no course or training — just curiosity, overnight coffee and stubbornly finishing what I start. Cheap AI coding subscriptions I recommend are listed below (DeepAI Code, OpenCode, Muse Code).
+>
+> 💛 *Donateware: if you like it, a coffee keeps the code flowing — no subscription trap, no ads, no pressure.*
+
 
 Vibe Coding mit KI macht Spaß — ich denke, es kann evtl. abhängig
 machen, aber natürlich will man sein Projekt stets verbessern und
